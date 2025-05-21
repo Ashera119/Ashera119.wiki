@@ -9,7 +9,7 @@ Configurer un partage de fichiers entre une machine Linux (Zorin OS) et une mach
 
 ~
 
-sudo su
+- sudo su
 
 ~
 
@@ -17,9 +17,9 @@ sudo su
 
 ~
 
-apt-get update
+- apt-get update
 
-apt install samba -y
+- apt install samba -y
 
 ~
 
@@ -29,11 +29,11 @@ Affichez les fichiers existants et naviguez :
 
 ~
 
-ls
+- ls
 
-cd ..
+- cd ..
 
-ls
+- ls
 
 ~
 
@@ -42,9 +42,9 @@ Puis créez un dossier :
 
 ~
 
-mkdir nom_du_dossier_partagé
+- mkdir nom_du_dossier_partagé
 
-ls
+- ls
 
 ~
 
@@ -52,7 +52,7 @@ Changer les droits d’accès pour que tout le monde puisse y accéder :
 
 ~
 
-chmod 777 nom_du_dossier_partagé
+- chmod 777 nom_du_dossier_partagé
 
 ~
 
@@ -63,9 +63,9 @@ Allez dans le dossier de configuration :
 
 ~
 
-cd /etc/samba
+- cd /etc/samba
 
-ls
+- ls
 
 ~
 
@@ -73,7 +73,7 @@ Assurez-vous que le fichier smb.conf est présent. Ouvrez-le :
 
 ~
 
-gedit smb.conf
+- gedit smb.conf
 
 ~
 
@@ -81,23 +81,20 @@ Faites une sauvegarde par précaution :
 
 ~
 
-cp smb.conf smb.conf.save
+- cp smb.conf smb.conf.save
 
-ls
+- ls
 
 ~
-
-
-
 
 
 5. Créer un groupe et un utilisateur Samba
 
 ~
 
-groupadd nom_du_groupe
+- groupadd nom_du_groupe
 
-useradd -m -g nom_du_groupe nom_utilisateur
+- useradd -m -g nom_du_groupe nom_utilisateur
 
 ~
 
@@ -105,7 +102,7 @@ Attribuer un mot de passe Samba :
 
 ~
 
-smbpasswd -a nom_utilisateur
+- smbpasswd -a nom_utilisateur
 
 ~
 
@@ -116,7 +113,7 @@ Ouvrez à nouveau le fichier de configuration :
 
 ~
 
-gedit smb.conf
+- gedit smb.conf
 
 ~
 
@@ -141,19 +138,19 @@ create mask = 0777
 
  Définit les droits des fichiers créés :
 
-        -  0777 = tous les droits (lecture, écriture, exécution) pour propriétaire, groupe et autres
+          0777 = tous les droits (lecture, écriture, exécution) pour propriétaire, groupe et autres
 
-        - 0770 = tous les droits pour propriétaire et groupe, rien pour les autres
+         0770 = tous les droits pour propriétaire et groupe, rien pour les autres
  
-        - 0755 = tous les droits pour propriétaire, lecture/exécution pour groupe et autres
+         0755 = tous les droits pour propriétaire, lecture/exécution pour groupe et autres
 
-        - 0740 = tous les droits pour propriétaire, lecture pour groupe, rien pour les autres
+         0740 = tous les droits pour propriétaire, lecture pour groupe, rien pour les autres
 
 
 directory mask = 0777
 
 
-       - Même principe que create mask, mais pour les dossiers
+        Même principe que create mask, mais pour les dossiers
 
 
 Copiez-collez ce bloc si vous voulez ajouter d’autres dossiers à partager.
@@ -164,9 +161,9 @@ Copiez-collez ce bloc si vous voulez ajouter d’autres dossiers à partager.
 
 ~
 
-/etc/init.d/smbd restart
+- /etc/init.d/smbd restart
 
-/etc/init.d/nmbd restart
+- /etc/init.d/nmbd restart
 
 ~
 
@@ -174,7 +171,7 @@ Vérifier que le service est actif :
 
 ~
 
-/etc/init.d/smbd status
+- /etc/init.d/smbd status
 
 ~
 
