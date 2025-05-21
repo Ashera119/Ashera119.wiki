@@ -9,7 +9,7 @@ Configurer un partage de fichiers entre une machine Linux (Zorin OS) et une mach
 
 ~
 
-- sudo su
+    sudo su
 
 ~
 
