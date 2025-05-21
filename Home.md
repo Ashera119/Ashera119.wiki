@@ -1,17 +1,23 @@
 🌐 Partager un dossier entre Zorin OS et Windows avec Samba
+
 🖥️ Objectif
-Configurer un partage de fichiers entre une machine Linux (Zorin OS) et une machine Windows via le protocole Samba, dans un réseau local en mode hôte-only (VM).
+
+Configurer un partage de fichiers entre une machine Linux (Zorin OS) et une machine Windows via le protocole Samba, dans un réseau local en mode hôte-only (VM)
 
 🔧 Partie 1 : Configuration de Samba sur Zorin OS
 1. Ouvrir un terminal et passer en administrateur
+
 ~
 sudo su
 ~
+
 2. Mettre à jour les paquets et installer Samba
+
 ~
 apt-get update
 apt install samba -y
 ~
+
 3. Créer le dossier à partager
 Affichez les fichiers existants et naviguez :
 ~
