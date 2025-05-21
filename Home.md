@@ -20,12 +20,15 @@ apt install samba -y
 
 3. Créer le dossier à partager
 Affichez les fichiers existants et naviguez :
+
 ~
 ls
 cd ..
 ls
 ~
+
 Puis créez un dossier :
+
 ~
 mkdir nom_du_dossier_partagé
 ls
@@ -79,11 +82,11 @@ browseable = yes
 read only = no
 writable = yes
 create mask = 0777
-# Définit les droits des fichiers créés :
-#   0777 = tous les droits (lecture, écriture, exécution) pour propriétaire, groupe et autres
-#   0770 = tous les droits pour propriétaire et groupe, rien pour les autres
-#   0755 = tous les droits pour propriétaire, lecture/exécution pour groupe et autres
-#   0740 = tous les droits pour propriétaire, lecture pour groupe, rien pour les autres
+ Définit les droits des fichiers créés :
+   0777 = tous les droits (lecture, écriture, exécution) pour propriétaire, groupe et autres
+   0770 = tous les droits pour propriétaire et groupe, rien pour les autres
+   0755 = tous les droits pour propriétaire, lecture/exécution pour groupe et autres
+  0740 = tous les droits pour propriétaire, lecture pour groupe, rien pour les autres
 
 directory mask = 0777
 # Même principe que create mask, mais pour les dossiers
