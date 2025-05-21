@@ -141,19 +141,19 @@ create mask = 0777
 
  Définit les droits des fichiers créés :
 
-   0777 = tous les droits (lecture, écriture, exécution) pour propriétaire, groupe et autres
+        -  0777 = tous les droits (lecture, écriture, exécution) pour propriétaire, groupe et autres
 
-   0770 = tous les droits pour propriétaire et groupe, rien pour les autres
+        - 0770 = tous les droits pour propriétaire et groupe, rien pour les autres
+ 
+        - 0755 = tous les droits pour propriétaire, lecture/exécution pour groupe et autres
 
-   0755 = tous les droits pour propriétaire, lecture/exécution pour groupe et autres
-
-  0740 = tous les droits pour propriétaire, lecture pour groupe, rien pour les autres
+        - 0740 = tous les droits pour propriétaire, lecture pour groupe, rien pour les autres
 
 
 directory mask = 0777
 
 
- Même principe que create mask, mais pour les dossiers
+       - Même principe que create mask, mais pour les dossiers
 
 
 Copiez-collez ce bloc si vous voulez ajouter d’autres dossiers à partager.
