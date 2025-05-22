@@ -121,7 +121,7 @@ Ajoutez ceci à la fin :
 
 tout les droit : 
 
-    [nom_du_dossier_partage]
+    [nom_du_dossier_partage -W]
 
     comment = Partage Samba
 
@@ -143,7 +143,7 @@ Copiez-collez ce bloc si vous voulez ajouter d’autres dossiers à partager.
 
 que la lecture : 
 
-    [nom_du_dossier_partage]
+    [nom_du_dossier_partage -R]
 
     comment = Partage Samba
 
