@@ -143,23 +143,23 @@ Copiez-collez ce bloc si vous voulez ajouter d’autres dossiers à partager.
 
 que la lecture : 
 
-   [nom_du_dossier_partage]
+    [nom_du_dossier_partage]
 
-   comment = Partage Samba
+    comment = Partage Samba
 
-   path = /home/nom_du_dossier_partagé
+    path = /home/nom_du_dossier_partagé
 
-   valid users = @nom_du_groupe
+    valid users = @nom_du_groupe
 
-   browseable = yes
+    browseable = yes
 
-   read only = yes
+    read only = yes
 
-   writable = no
+    writable = no
 
-   create mask = 0444
+    create mask = 0444
 
-   directory mask = 0444
+    directory mask = 0444
 
 
 
