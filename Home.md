@@ -155,6 +155,20 @@ directory mask = 0777
 
 Copiez-collez ce bloc si vous voulez ajouter d’autres dossiers à partager.
 
+que la lectur : 
+
+   [nom_du_dossier_partage]
+   comment = Partage Samba
+   path = /home/nom_du_dossier_partagé
+   valid users = @nom_du_groupe
+   browseable = yes
+   read only = yes
+   writable = no
+   create mask = 0444
+   directory mask = 0444
+
+
+
 
 7. Redémarrer les services Samba
 
