@@ -119,45 +119,29 @@ Ouvrez à nouveau le fichier de configuration :
 
 Ajoutez ceci à la fin :
 
+tout les droit : 
 
-[nom_du_dossier_partage]
+    [nom_du_dossier_partage]
 
-comment = Partage Samba
+    comment = Partage Samba
 
-path = /home/nom_du_dossier_partagé
+    path = /home/nom_du_dossier_partagé
 
-valid users = @nom_du_groupe
+    valid users = @nom_du_groupe
 
-browseable = yes
+    browseable = yes
 
-read only = no
+    read only = no
 
-writable = yes
+    writable = yes
 
-create mask = 0777
+    create mask = 0777
 
- Définit les droits des fichiers créés :
-
--0777 = tous les droits (lecture, écriture, exécution) pour propriétaire, groupe et autres
-
--0770 = tous les droits pour propriétaire et groupe, rien pour les autres
- 
--0755 = tous les droits pour propriétaire, lecture/exécution pour groupe et autres
-
--0740 = tous les droits pour propriétaire, lecture pour groupe, rien pour les autres
-
-
-directory mask = 0777
-
-
--Même principe que create mask, mais pour les dossiers
-
+    directory mask = 0777
 
 Copiez-collez ce bloc si vous voulez ajouter d’autres dossiers à partager.
 
-
-que la lectur : 
-
+que la lecture : 
 
    [nom_du_dossier_partage]
 
